@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-translations-demo",
-  "version": "2.0.48",
+  "version": "2.0.49",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -14,7 +14,7 @@
     "wexample/symfony-content": ">=4.0.12",
     "wexample/symfony-design-system": ">=55.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=30.0.0",
+    "wexample/symfony-loader": ">=31.0.0",
     "wexample/symfony-translations": ">=23.0.0",
     "wexample/symfony-translations-ds": ">=2.0.20"
   },
