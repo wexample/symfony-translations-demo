@@ -1,6 +1,6 @@
 # symfony-translations-demo
 
-Version: 2.0.63
+Version: 2.0.64
 
 Demo of wexample/symfony-translations: localized urls, interface and entity content translation
 
